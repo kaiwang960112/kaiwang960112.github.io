@@ -22,6 +22,7 @@ window.SITE = {
       authors: "Linxi Xie, Chonghua Liao, Mengxuan Wu, Guandao Yang, Zhangyang Wang, Kai Wang",
       venue: "arXiv 2026", type: "preprint", year: 2026,
       topics: ["paramgen"], selected: true,
+      img: "assets/img/papers/arXiv-2026-WASP.webp",
       links: { Paper: "https://arxiv.org/abs/2611.30134", Project: "https://lafoucc.github.io/WASP/" }
     },
     {
@@ -29,6 +30,7 @@ window.SITE = {
       authors: "Xinhao Zhong, Mengxuan Wu, Chonghua Liao, Linxi Xie, Ruicheng Feng, et al., Damian Borth, Haggai Maron, Haoyu Cao, Zhangyang Wang, Kai Wang",
       venue: "arXiv 2026", type: "preprint", year: 2026,
       topics: ["paramgen"], selected: true,
+      img: "assets/img/papers/arXiv-2026-CLIK.webp",
       links: { Paper: "https://arxiv.org/abs/2610.38356" }
     },
     {
@@ -36,6 +38,7 @@ window.SITE = {
       authors: "Yitong Yang, Yinglin Wang, Xuexin Liu, Wei Chen, Zhaoyang Xu, Jiaxin Lin, Rui Chen, Shuting He, Kai Wang",
       venue: "arXiv 2026", type: "preprint", year: 2026,
       topics: ["paramgen", "vision"], selected: true,
+      img: "assets/img/papers/arXiv-2026-ReVision.webp",
       links: { Paper: "https://arxiv.org/abs/2610.23533" }
     },
     {
@@ -43,6 +46,7 @@ window.SITE = {
       authors: "Zhaofeng Hu, Leyao Wang, Minghui Wu, Tianyu Fu, Chenxu Zhao, Qinbo Zhang, Haoyu Chen, Kai Wang, Sifan Zhou, Xiaobo Wang, Ci-Jyun Liang, Shuo Wang",
       venue: "arXiv 2026", type: "preprint", year: 2026,
       topics: ["paramgen"], selected: true,
+      img: "assets/img/papers/arXiv-2026-GenVLA.webp",
       links: { Paper: "https://arxiv.org/abs/2611.39395" }
     },
     {
@@ -50,6 +54,7 @@ window.SITE = {
       authors: "Ziyan Liu, Jiting Liu, Weihong Zhong, Wenda Yu, Yeqiu Chen, Jason Li, Xiaojiang Peng, Shuyuan Hu, Kai Wang, Bo Zhao",
       venue: "arXiv 2026", type: "preprint", year: 2026,
       topics: ["paramgen"], selected: true,
+      img: "assets/img/papers/arXiv-2026-MorphAct.webp",
       links: { Paper: "https://arxiv.org/abs/2610.20019", Project: "https://mint-sjtu.github.io/MorphAct.io/" }
     },
     {
