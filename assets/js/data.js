@@ -15,6 +15,7 @@ window.SITE = {
       authors: "Zekai Li, Xinhao Zhong, et al., Zhangyang Wang, Bo Zhao, Yang You, Kai Wang",
       venue: "NeurIPS 2026", type: "conference", year: 2026, note: "Oral · Evaluations & Datasets Track (top 0.4%)",
       topics: ["data"], selected: true,
+      img: "assets/img/papers/NeurIPS-2026-DD-Ranking.webp",
       links: { Paper: "https://arxiv.org/abs/2505.13300", NeurIPS: "https://neurips.cc/virtual/2026/oral/139356" }
     },
     {
