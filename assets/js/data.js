@@ -38,7 +38,7 @@ window.SITE = {
       title: "ReVision: Reprogramming Image Generators for Dense Visual Perception",
       authors: "Yitong Yang, Yinglin Wang, Xuexin Liu, Wei Chen, Zhaoyang Xu, Jiaxin Lin, Rui Chen, Shuting He, Kai Wang",
       venue: "arXiv 2026", type: "preprint", year: 2026,
-      topics: ["paramgen", "vision"], selected: true,
+      topics: ["paramgen"], selected: true,
       img: "assets/img/papers/arXiv-2026-ReVision.webp",
       links: { Paper: "https://arxiv.org/abs/2610.23533" }
     },
@@ -157,7 +157,7 @@ window.SITE = {
       title: "InfoBatch: Lossless Training Speed Up by Unbiased Dynamic Data Pruning",
       authors: "Ziheng Qin*, Kai Wang*, Zangwei Zheng, Jianyang Gu, Xiangyu Peng, Zhaopan Xu, Daquan Zhou, Lei Shang, Baigui Sun, Xuansong Xie, Yang You",
       venue: "ICLR 2024", type: "conference", year: 2024, note: "Oral (1.2%) · Co-first author & project lead",
-      topics: ["data", "efficient"], selected: true,
+      topics: ["data"], selected: true,
       img: "assets/img/papers/ICLR-2024-InfoBatch.webp",
       links: { Paper: "https://arxiv.org/pdf/2303.04947.pdf", Code: "https://github.com/NUS-HPC-AI-Lab/InfoBatch", OpenReview: "https://openreview.net/forum?id=C61sk5LsK6" }
     },
@@ -206,7 +206,7 @@ window.SITE = {
       title: "An Efficient Training Approach for Very Large Scale Face Recognition",
       authors: "Kai Wang, Shuo Wang, Panpan Zhang, Zhipeng Zhou, Zheng Zhu, Xiaobo Wang, Xiaojiang Peng, Baigui Sun, Hao Li, Yang You",
       venue: "CVPR 2022", type: "conference", year: 2022,
-      topics: ["vision", "efficient"],
+      topics: ["vision"],
       img: "assets/img/papers/CVPR-2022-FFC.webp",
       links: { Paper: "https://arxiv.org/pdf/2105.10375.pdf", Code: "https://github.com/tiandunx/FFC" }
     },

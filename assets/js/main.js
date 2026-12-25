@@ -132,12 +132,15 @@
       var shown = pubs.filter(function (p) { return matches(p, current); });
       var html = shown.map(pubHTML).join('');
       if (current === 'selected') {
-        // Selected view: parameter generation gets its own group, ahead of the rest.
-        var pg = shown.filter(function (p) { return matches(p, 'paramgen'); });
-        var rest = shown.filter(function (p) { return !matches(p, 'paramgen'); });
-        if (pg.length && rest.length) {
-          html = '<h3 class="pub-group">Parameter Generation<span>' + pg.length + '</span></h3>' + pg.map(pubHTML).join('') +
-            '<h3 class="pub-group">More Selected Work<span>' + rest.length + '</span></h3>' + rest.map(pubHTML).join('');
+        // Selected view: long-horizon agents first, then parameter generation, then the rest.
+        var group = function (label, items) {
+          return items.length ? '<h3 class="pub-group">' + label + '<span>' + items.length + '</span></h3>' + items.map(pubHTML).join('') : '';
+        };
+        var ag = shown.filter(function (p) { return matches(p, 'agents'); });
+        var pg = shown.filter(function (p) { return !matches(p, 'agents') && matches(p, 'paramgen'); });
+        var rest = shown.filter(function (p) { return !matches(p, 'agents') && !matches(p, 'paramgen'); });
+        if (ag.length + pg.length && rest.length) {
+          html = group('Long-Horizon Agent Design', ag) + group('Parameter Generation', pg) + group('More Selected Work', rest);
         }
       }
       list.innerHTML = shown.length ? html : '<p class="empty">No papers in this category yet.</p>';
