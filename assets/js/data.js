@@ -42,14 +42,14 @@ window.SITE = {
       title: "GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies",
       authors: "Zhaofeng Hu, Leyao Wang, Minghui Wu, Tianyu Fu, Chenxu Zhao, Qinbo Zhang, Haoyu Chen, Kai Wang, Sifan Zhou, Xiaobo Wang, Ci-Jyun Liang, Shuo Wang",
       venue: "arXiv 2026", type: "preprint", year: 2026,
-      topics: ["paramgen"],
+      topics: ["paramgen"], selected: true,
       links: { Paper: "https://arxiv.org/abs/2611.39395" }
     },
     {
       title: "MorphAct: Robot Policies Morphing with the Worlds They Act In",
       authors: "Ziyan Liu, Jiting Liu, Weihong Zhong, Wenda Yu, Yeqiu Chen, Jason Li, Xiaojiang Peng, Shuyuan Hu, Kai Wang, Bo Zhao",
       venue: "arXiv 2026", type: "preprint", year: 2026,
-      topics: ["paramgen"],
+      topics: ["paramgen"], selected: true,
       links: { Paper: "https://arxiv.org/abs/2610.20019", Project: "https://mint-sjtu.github.io/MorphAct.io/" }
     },
     {
