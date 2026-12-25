@@ -18,6 +18,41 @@ window.SITE = {
       links: { Paper: "https://arxiv.org/abs/2505.13300", NeurIPS: "https://neurips.cc/virtual/2026/oral/139356" }
     },
     {
+      title: "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+      authors: "Linxi Xie, Chonghua Liao, Mengxuan Wu, Guandao Yang, Zhangyang Wang, Kai Wang",
+      venue: "arXiv 2026", type: "preprint", year: 2026,
+      topics: ["paramgen"], selected: true,
+      links: { Paper: "https://arxiv.org/abs/2611.30134", Project: "https://lafoucc.github.io/WASP/" }
+    },
+    {
+      title: "Encode Once, Answer Many: Internalizing Context via Parametric Flow",
+      authors: "Xinhao Zhong, Mengxuan Wu, Chonghua Liao, Linxi Xie, Ruicheng Feng, et al., Damian Borth, Haggai Maron, Haoyu Cao, Zhangyang Wang, Kai Wang",
+      venue: "arXiv 2026", type: "preprint", year: 2026,
+      topics: ["paramgen"], selected: true,
+      links: { Paper: "https://arxiv.org/abs/2610.38356" }
+    },
+    {
+      title: "ReVision: Reprogramming Image Generators for Dense Visual Perception",
+      authors: "Yitong Yang, Yinglin Wang, Xuexin Liu, Wei Chen, Zhaoyang Xu, Jiaxin Lin, Rui Chen, Shuting He, Kai Wang",
+      venue: "arXiv 2026", type: "preprint", year: 2026,
+      topics: ["paramgen", "vision"], selected: true,
+      links: { Paper: "https://arxiv.org/abs/2610.23533" }
+    },
+    {
+      title: "GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies",
+      authors: "Zhaofeng Hu, Leyao Wang, Minghui Wu, Tianyu Fu, Chenxu Zhao, Qinbo Zhang, Haoyu Chen, Kai Wang, Sifan Zhou, Xiaobo Wang, Ci-Jyun Liang, Shuo Wang",
+      venue: "arXiv 2026", type: "preprint", year: 2026,
+      topics: ["paramgen"],
+      links: { Paper: "https://arxiv.org/abs/2611.39395" }
+    },
+    {
+      title: "MorphAct: Robot Policies Morphing with the Worlds They Act In",
+      authors: "Ziyan Liu, Jiting Liu, Weihong Zhong, Wenda Yu, Yeqiu Chen, Jason Li, Xiaojiang Peng, Shuyuan Hu, Kai Wang, Bo Zhao",
+      venue: "arXiv 2026", type: "preprint", year: 2026,
+      topics: ["paramgen"],
+      links: { Paper: "https://arxiv.org/abs/2610.20019", Project: "https://mint-sjtu.github.io/MorphAct.io/" }
+    },
+    {
       title: "StateM: Reaching 95.3% Raw Accuracy, or a $15 Frontier Run, on Terminal-Bench 2.1 via Harness Scaling",
       authors: "Ziheng Qin, Yaxin Lu, Zhangyang Wang, Kai Wang",
       venue: "arXiv 2026", type: "preprint", year: 2026,
@@ -191,6 +226,7 @@ window.SITE = {
 
   // date: short label shown on the left; html is allowed in text; logo: optional small icon.
   news: [
+    { date: "Nov 2026", text: 'New parameter generation preprints: <a href="https://arxiv.org/abs/2611.30134">WASP</a> (continual LLM personalization), <a href="https://arxiv.org/abs/2610.38356">Encode Once, Answer Many</a> (internalizing context into weights), and <a href="https://arxiv.org/abs/2610.23533">ReVision</a> (dense visual perception); with collaborators, <a href="https://arxiv.org/abs/2611.39395">GenVLA</a> and <a href="https://arxiv.org/abs/2610.20019">MorphAct</a> bring it to robot policies.' },
     { date: "Oct 2026", text: '<a href="https://scholar.google.com/citations?user=9lKm_5IAAAAJ">Dongwen</a> is admitted to the NUS PhD program. Congratulations!' },
     { date: "Oct 2026", hot: true, text: '<a href="https://lizekai-richard.github.io/">Zekai</a>\'s paper <b>DD-Ranking: Rethinking the Evaluation of Dataset Distillation</b> is accepted as an <b>Oral</b> at the NeurIPS 2026 Evaluations &amp; Datasets Track (15 orals out of 3,757 submissions, top 0.4%).' },
     { date: "Sep 2026", text: "Four papers accepted to <b>NeurIPS 2026</b>." },
