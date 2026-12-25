@@ -59,6 +59,14 @@ window.SITE = {
       links: { Paper: "https://arxiv.org/abs/2610.20019", Project: "https://mint-sjtu.github.io/MorphAct.io/" }
     },
     {
+      title: "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      authors: "Jiaxin Hong, Jian Hu, Kehan Wang, Yanpei Guo, Xinhao Zhong, et al., Huazhe Xu, Zhangyang Wang, Haoyu Cao+, Ruicheng Feng+, Kai Wang+",
+      venue: "arXiv 2026", type: "preprint", year: 2026,
+      topics: ["agents"], selected: true,
+      img: "assets/img/papers/arXiv-2026-DeskEval-Slides.webp",
+      links: { Paper: "https://arxiv.org/abs/2612.31455", Project: "https://workbuddybench.com/deskeval-slides.html" }
+    },
+    {
       title: "StateM: Reaching 95.3% Raw Accuracy, or a $15 Frontier Run, on Terminal-Bench 2.1 via Harness Scaling",
       authors: "Ziheng Qin, Yaxin Lu, Zhangyang Wang, Kai Wang",
       venue: "arXiv 2026", type: "preprint", year: 2026,
@@ -232,6 +240,7 @@ window.SITE = {
 
   // date: short label shown on the left; html is allowed in text; logo: optional small icon.
   news: [
+    { date: "Dec 2026", hot: true, logo: "assets/img/logos/workbuddy.webp", text: 'We release <a href="https://workbuddybench.com/deskeval-slides.html"><b>DeskEval-Slides</b></a>, a production-aligned benchmark for AI presentation generation with 192 full-deck tasks across eight domains. It is now included in <a href="https://workbuddybench.com/"><b>Tencent WorkBuddy Bench</b></a> as a Special Track. <a href="https://arxiv.org/abs/2612.31455">Paper</a>' },
     { date: "Nov 2026", text: 'New parameter generation preprints: <a href="https://arxiv.org/abs/2611.30134">WASP</a> (continual LLM personalization), <a href="https://arxiv.org/abs/2610.38356">Encode Once, Answer Many</a> (internalizing context into weights), and <a href="https://arxiv.org/abs/2610.23533">ReVision</a> (dense visual perception); with collaborators, <a href="https://arxiv.org/abs/2611.39395">GenVLA</a> and <a href="https://arxiv.org/abs/2610.20019">MorphAct</a> bring it to robot policies.' },
     { date: "Oct 2026", text: '<a href="https://scholar.google.com/citations?user=9lKm_5IAAAAJ">Dongwen</a> is admitted to the NUS PhD program. Congratulations!' },
     { date: "Oct 2026", hot: true, text: '<a href="https://lizekai-richard.github.io/">Zekai</a>\'s paper <b>DD-Ranking: Rethinking the Evaluation of Dataset Distillation</b> is accepted as an <b>Oral</b> at the NeurIPS 2026 Evaluations &amp; Datasets Track (15 orals out of 3,757 submissions, top 0.4%).' },
